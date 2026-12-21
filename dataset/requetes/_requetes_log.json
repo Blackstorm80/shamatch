@@ -1,0 +1,23 @@
+{
+ "q1_societegenerale_page-logo-officielle.png": {
+  "url": "https://www.societegenerale.com/sites/default/files/image/2023-04/logo-societe-generale.png",
+  "source": "page officielle du logo (societegenerale.com/en/societe-generale-logo)"
+ },
+ "q2_orange_favicon-180.png": {
+  "url": "https://hporange.cdn.s.woopic.com/sg1/apple-touch-icon.png",
+  "source": "apple-touch-icon déclaré par www.orange.fr"
+ },
+ "q3_amazon_photo-emballage.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/The-grand-tour-amazon-prime-packing-tape-cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "Wikimedia Commons, File:The-grand-tour-amazon-prime-packing-tape-cropped.jpg (CC0)"
+ },
+ "q4_ameli_version-mobile.png": {
+  "url": "https://www.ameli.fr/",
+  "source": "logo de l'en-tête de www.ameli.fr en affichage mobile (iPhone 13)",
+  "selecteur": "header img[alt*='meli' i]"
+ },
+ "q5_microsoft_mode-sombre.png": {
+  "url": "https://login.live.com/",
+  "source": "logo de login.live.com en mode sombre (prefers-color-scheme: dark), page différente de celle des captures"
+ }
+}

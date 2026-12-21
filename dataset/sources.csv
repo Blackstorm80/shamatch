@@ -1,0 +1,39 @@
+﻿fichier;ensemble;marque;type;source;date_capture;remarque
+amazon_accueil.png;reference;amazon;accueil;https://www.amazon.fr/;2026-12-17 13:40;
+amazon_connexion.png;reference;amazon;connexion;https://www.amazon.fr/ax/claim;2026-12-17 13:40;
+ameli_accueil.png;reference;ameli;accueil;https://www.ameli.fr/;2026-12-17 13:44;fenêtre « code postal » ouverte par-dessus la page
+ameli_connexion.png;reference;ameli;connexion;https://assure.ameli.fr/PortailAS/appmanager/PortailAS/assure;2026-12-17 13:44;bandeau cookies encore visible en bas
+apple_accueil.png;reference;apple;accueil;https://www.apple.com/fr/;2026-12-17 13:39;
+apple_connexion.png;reference;apple;connexion;https://account.apple.com/sign-in;2026-12-17 13:39;
+bnpparibas_accueil.png;reference;bnpparibas;accueil;https://mabanque.bnpparibas/ (affichage mobile);2026-12-17;capture manuelle (César)
+bnpparibas_connexion.png;reference;bnpparibas;connexion;https://mabanque.bnpparibas/fr/connexion;2026-12-17;capture manuelle (César)
+doctolib_accueil.png;reference;doctolib;accueil;https://www.doctolib.fr/;2026-12-17 13:42;
+doctolib_connexion.png;reference;doctolib;connexion;https://www.doctolib.fr/sessions/new;2026-12-17 13:43;
+impots_accueil.png;reference;impots;accueil;https://www.impots.gouv.fr/accueil;2026-12-17 13:41;
+impots_connexion.png;reference;impots;connexion;https://cfspart-idp.impots.gouv.fr/oauth2/authorize;2026-12-17 13:41;
+labanquepostale_accueil.png;reference;labanquepostale;accueil;https://www.labanquepostale.fr/;2026-12-17 13:44;
+labanquepostale_connexion.png;reference;labanquepostale;connexion;https://voscomptesenligne.labanquepostale.fr/auth/digital-authentification/connexion;2026-12-17 13:44;formulaire seul, aucun logo visible
+laposte_accueil.png;reference;laposte;accueil;https://www.laposte.fr/ (affichage mobile);2026-12-17;capture manuelle (César)
+laposte_connexion.png;reference;laposte;connexion;page de connexion La Poste;2026-12-17;capture manuelle (César)
+microsoft_accueil.png;reference;microsoft;accueil;https://www.microsoft.com/fr-fr;2026-12-17 13:39;
+microsoft_connexion.png;reference;microsoft;connexion;https://login.microsoftonline.com/common/oauth2/v2.0/authorize;2026-12-17 13:39;
+netflix_accueil.png;reference;netflix;accueil;https://www.netflix.com/fr/;2026-12-17 13:40;
+netflix_connexion.png;reference;netflix;connexion;https://www.netflix.com/fr/login;2026-12-17 13:40;
+orange_accueil.png;reference;orange;accueil;https://www.orange.fr/portail;2026-12-17 13:41;
+orange_connexion.png;reference;orange;connexion;https://login.orange.fr/ (mode sombre);2026-12-17;capture manuelle (César)
+paypal_accueil.png;reference;paypal;accueil;https://www.paypal.com/fr/home (affichage mobile);2026-12-17;capture manuelle (César)
+paypal_connexion.png;reference;paypal;connexion;https://www.paypal.com/signin;2026-12-17;capture manuelle (César)
+sncfconnect_accueil.png;reference;sncfconnect;accueil;https://www.sncf-connect.com/ (affichage mobile, converti de WebP en PNG);2026-12-17;capture manuelle (César)
+sncfconnect_connexion.png;reference;sncfconnect;connexion;page « Mon Identifiant SNCF » (création de compte);2026-12-17;capture manuelle (César)
+societegenerale_accueil.png;reference;societegenerale;accueil;https://particuliers.sg.fr/;2026-12-17 13:44;
+societegenerale_connexion.png;reference;societegenerale;connexion;https://particuliers.sg.fr/icd/cbo/index-react-authsec.html#/synthese;2026-12-17 13:45;
+q1_societegenerale_page-logo-officielle.png;requete;societegenerale;page-logo-officielle;page officielle du logo (societegenerale.com/en/societe-generale-logo) — https://www.societegenerale.com/sites/default/files/image/2023-04/logo-societe-generale.png;2026-12-17;
+q2_orange_favicon-180.png;requete;orange;favicon-180;apple-touch-icon déclaré par www.orange.fr — https://hporange.cdn.s.woopic.com/sg1/apple-touch-icon.png;2026-12-17;
+q3_amazon_photo-emballage.jpg;requete;amazon;photo-emballage;Wikimedia Commons, File:The-grand-tour-amazon-prime-packing-tape-cropped.jpg (CC0) — https://upload.wikimedia.org/wikipedia/commons/c/c0/The-grand-tour-amazon-prime-packing-tape-cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original;2026-12-17;
+q4_ameli_version-mobile.png;requete;ameli;version-mobile;logo de l'en-tête de www.ameli.fr en affichage mobile (iPhone 13) — https://www.ameli.fr/;2026-12-17;
+q5_microsoft_mode-sombre.png;requete;microsoft;mode-sombre;logo de login.live.com en mode sombre (prefers-color-scheme: dark), page différente de celle des captures — https://login.live.com/;2026-12-17;
+q6_paypal_photo-siege.png;requete;paypal;photo-siege;à compléter (origine de l'image);2026-12-17;fournie par César
+q7_laposte_photo-boite-aux-lettres.webp;requete;laposte;photo-boite-aux-lettres;à compléter (origine de l'image);2026-12-17;fournie par César
+q8_sncfconnect_visuel-montage.png;requete;sncfconnect;visuel-montage;à compléter (origine de l'image);2026-12-17;fournie par César
+q9_bnpparibas_photo-tour.webp;requete;bnpparibas;photo-tour;à compléter (origine de l'image);2026-12-17;fournie par César
+q10_orange_visuel-publicitaire.png;requete;orange;visuel-publicitaire;à compléter (origine de l'image);2026-12-17;fournie par César

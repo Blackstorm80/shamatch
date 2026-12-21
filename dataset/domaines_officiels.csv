@@ -1,0 +1,48 @@
+﻿marque;domaine;type;verification;remarque
+microsoft;microsoft.com;principal;test du 17/12/2026 : répond (www.microsoft.com);
+microsoft;microsoftonline.com;connexion;page de connexion capturée sur login.microsoftonline.com;le domaine nu ne répond pas, seul le sous-domaine login. existe
+microsoft;live.com;connexion;test du 17/12/2026 : redirige vers outlook.live.com;login.live.com = connexion grand public
+microsoft;outlook.com;service;test du 17/12/2026 : redirige vers outlook.live.com;
+microsoft;office.com;service;test du 17/12/2026 : redirige vers m365.cloud.microsoft;
+microsoft;microsoft365.com;service;test du 17/12/2026 : redirige vers m365.cloud.microsoft;
+microsoft;cloud.microsoft;service;cible de redirection de office.com et microsoft365.com;
+apple;apple.com;principal;test du 17/12/2026 : répond (www.apple.com);connexion sur account.apple.com
+apple;apple.fr;pays;test du 17/12/2026 : redirige vers www.apple.com;
+apple;icloud.com;service;test du 17/12/2026 : répond (www.icloud.com);
+amazon;amazon.fr;pays;test du 17/12/2026 : répond (www.amazon.fr);domaine des captures
+amazon;amazon.com;principal;test du 17/12/2026 : répond;
+amazon;amazon.de;pays;test du 17/12/2026 : répond;
+amazon;amazon.co.uk;pays;test du 17/12/2026 : répond;
+amazon;amazon.es;pays;test du 17/12/2026 : répond;
+amazon;amazon.it;pays;test du 17/12/2026 : répond;
+amazon;amazon.be;pays;test du 17/12/2026 : répond;
+paypal;paypal.com;principal;test du 17/12/2026 : répond (bloque les robots, 403);domaine des captures
+paypal;paypal.fr;pays;test du 17/12/2026 : redirige vers www.paypal.com;
+paypal;paypal.me;service;test du 17/12/2026 : redirige vers www.paypal.com;
+netflix;netflix.com;principal;test du 17/12/2026 : répond;
+netflix;netflix.fr;pays;test du 17/12/2026 : redirige vers www.netflix.com;
+ameli;ameli.fr;principal;test du 17/12/2026 : répond;connexion sur assure.ameli.fr
+ameli;assurance-maladie.fr;redirection;test du 17/12/2026 : redirige vers www.assurance-maladie.ameli.fr;
+laposte;laposte.fr;principal;test du 17/12/2026 : répond (bloque les robots, 403);domaine des captures
+laposte;laposte.com;redirection;test du 17/12/2026 : redirige vers www.laposte.fr;
+laposte;laposte.net;service;test du 17/12/2026 : répond;messagerie La Poste
+laposte;lapostegroupe.com;groupe;test du 17/12/2026 : répond;site du groupe
+impots;impots.gouv.fr;principal;test du 17/12/2026 : répond;connexion sur cfspart-idp.impots.gouv.fr
+bnpparibas;bnpparibas;principal;domaine de premier niveau propre à la marque : tout nom en .bnpparibas lui appartient;"captures sur mabanque.bnpparibas ; group.bnpparibas = groupe"
+bnpparibas;bnpparibas.com;groupe;test du 17/12/2026 : accès bloqué (403), pas de redirection observée;non confirmé par le test
+bnpparibas;bnpparibas.fr;pays;test du 17/12/2026 : accès bloqué (403), pas de redirection observée;non confirmé par le test
+societegenerale;sg.fr;principal;test du 17/12/2026 : redirige vers particuliers.sg.fr;domaine des captures
+societegenerale;societegenerale.com;groupe;test du 17/12/2026 : répond;page officielle du logo (requête q1)
+societegenerale;societegenerale.fr;redirection;test du 17/12/2026 : délai dépassé, rien observé;"non confirmé par le test ; particuliers.societegenerale.fr redirige bien vers particuliers.sg.fr"
+labanquepostale;labanquepostale.fr;principal;test du 17/12/2026 : répond;connexion sur voscomptesenligne.labanquepostale.fr
+labanquepostale;labanquepostale.com;groupe;test du 17/12/2026 : répond;
+orange;orange.fr;principal;test du 17/12/2026 : répond;connexion sur login.orange.fr
+orange;orange.com;groupe;test du 17/12/2026 : répond;
+sncfconnect;sncf-connect.com;principal;test du 17/12/2026 : répond (bloque les robots, 403);domaine des captures
+sncfconnect;sncf;connexion;domaine de premier niveau propre à la marque : tout nom en .sncf lui appartient;page de connexion « Mon Identifiant SNCF » sur monidentifiant.sncf
+sncfconnect;sncf.com;groupe;test du 17/12/2026 : redirige vers www.groupe-sncf.com;logo SNCF du groupe, pas celui de SNCF Connect
+sncfconnect;groupe-sncf.com;groupe;cible de redirection de sncf.com et sncf.fr;
+doctolib;doctolib.fr;principal;test du 17/12/2026 : répond;
+doctolib;doctolib.com;redirection;test du 17/12/2026 : redirige vers www.doctolib.fr;
+doctolib;doctolib.de;pays;test du 17/12/2026 : répond;
+doctolib;doctolib.it;pays;test du 17/12/2026 : répond;
