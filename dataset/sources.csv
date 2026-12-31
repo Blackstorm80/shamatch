@@ -37,3 +37,25 @@ q7_laposte_photo-boite-aux-lettres.webp;requete;laposte;photo-boite-aux-lettres;
 q8_sncfconnect_visuel-montage.png;requete;sncfconnect;visuel-montage;à compléter (origine de l'image);2026-12-17;fournie par César
 q9_bnpparibas_photo-tour.webp;requete;bnpparibas;photo-tour;à compléter (origine de l'image);2026-12-17;fournie par César
 q10_orange_visuel-publicitaire.png;requete;orange;visuel-publicitaire;à compléter (origine de l'image);2026-12-17;fournie par César
+amazon_logo-accueil.png;logo;amazon;logo;https://www.amazon.fr/;2026-12-17 13:40;découpé dans references/amazon_accueil.png
+amazon_logo-connexion.png;logo;amazon;logo;https://www.amazon.fr/ax/claim;2026-12-17 13:40;découpé dans references/amazon_connexion.png
+ameli_logo-accueil.png;logo;ameli;logo;https://www.ameli.fr/;2026-12-17 13:44;découpé dans references/ameli_accueil.png
+ameli_logo-connexion.png;logo;ameli;logo;https://assure.ameli.fr/PortailAS/appmanager/PortailAS/assure;2026-12-17 13:44;découpé dans references/ameli_connexion.png
+apple_logo-accueil.png;logo;apple;logo;https://www.apple.com/fr/;2026-12-17 13:39;découpé dans references/apple_accueil.png
+apple_logo-connexion.png;logo;apple;logo;https://account.apple.com/sign-in;2026-12-17 13:39;découpé dans references/apple_connexion.png
+bnpparibas_logo-accueil.png;logo;bnpparibas;logo;https://mabanque.bnpparibas/ (affichage mobile);2026-12-17;découpé dans references/bnpparibas_accueil.png
+bnpparibas_logo-connexion.png;logo;bnpparibas;logo;https://mabanque.bnpparibas/fr/connexion;2026-12-17;découpé dans references/bnpparibas_connexion.png
+doctolib_logo-accueil.png;logo;doctolib;logo;https://www.doctolib.fr/;2026-12-17 13:42;découpé dans references/doctolib_accueil.png
+impots_logo-accueil.png;logo;impots;logo;https://www.impots.gouv.fr/accueil;2026-12-17 13:41;découpé dans references/impots_accueil.png
+labanquepostale_logo-accueil.png;logo;labanquepostale;logo;https://www.labanquepostale.fr/;2026-12-17 13:44;découpé dans references/labanquepostale_accueil.png
+laposte_logo-accueil.png;logo;laposte;logo;https://www.laposte.fr/ (affichage mobile);2026-12-17;découpé dans references/laposte_accueil.png
+laposte_logo-connexion.png;logo;laposte;logo;page de connexion La Poste;2026-12-17;découpé dans references/laposte_connexion.png
+microsoft_logo-accueil.png;logo;microsoft;logo;https://www.microsoft.com/fr-fr;2026-12-17 13:39;découpé dans references/microsoft_accueil.png
+microsoft_logo-connexion.png;logo;microsoft;logo;https://login.microsoftonline.com/common/oauth2/v2.0/authorize;2026-12-17 13:39;découpé dans references/microsoft_connexion.png
+netflix_logo-accueil.png;logo;netflix;logo;https://www.netflix.com/fr/;2026-12-17 13:40;découpé dans references/netflix_accueil.png
+orange_logo-accueil.png;logo;orange;logo;https://www.orange.fr/portail;2026-12-17 13:41;découpé dans references/orange_accueil.png
+paypal_logo-accueil.png;logo;paypal;logo;https://www.paypal.com/fr/home (affichage mobile);2026-12-17;découpé dans references/paypal_accueil.png
+paypal_logo-connexion.png;logo;paypal;logo;https://www.paypal.com/signin;2026-12-17;découpé dans references/paypal_connexion.png
+sncfconnect_logo-accueil.png;logo;sncfconnect;logo;https://www.sncf-connect.com/ (affichage mobile, converti de WebP en PNG);2026-12-17;découpé dans references/sncfconnect_accueil.png
+sncfconnect_logo-connexion.png;logo;sncfconnect;logo;page « Mon Identifiant SNCF » (création de compte);2026-12-17;découpé dans references/sncfconnect_connexion.png
+societegenerale_logo-accueil.png;logo;societegenerale;logo;https://particuliers.sg.fr/;2026-12-17 13:44;découpé dans references/societegenerale_accueil.png
