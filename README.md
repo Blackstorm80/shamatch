@@ -45,7 +45,6 @@ Attention : SHAMATCH peut signaler un faux site, mais il ne prouve jamais qu'un 
 - `logos/` : logos découpés dans ces captures
 - `requetes/` : images de test (q1 à q10)
 - `requetes_degradees/` : les mêmes images, abîmées (rotation, flou, etc.)
-- `presse/` : photos où on voit un logo
 - `domaines_officiels.csv` : domaines officiels de chaque marque
 - `sources.csv` : origine des images
 
